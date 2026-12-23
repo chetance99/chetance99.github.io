@@ -32,6 +32,9 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: site
+          # .well-known/assetlinks.json lives in a dot-directory; the action
+          # skips hidden files by default.
+          include-hidden-files: true
 
       - name: Deploy to GitHub Pages
         id: deployment
