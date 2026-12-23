@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.chetance99.twa",
+        "sha256_cert_fingerprints": ["32:C0:F7:22:5E:A0:0A:DB:42:92:71:E0:85:57:76:1E:0F:06:B9:F4:6B:52:B3:33:80:D8:6E:F2:9C:25:40:10"]
+      }
+    }]
